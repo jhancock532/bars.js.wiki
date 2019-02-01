@@ -3,7 +3,7 @@
 let mV = new MusicVisualiser();
 
 mV.paused = true; //Pauses the music.
-mV.paused = false; //Unpauses the music.
+mV.paused = false; //Plays the music.
 ```
 
 This property accepts any truthy value. It is defined in `bars.js` with the following:
