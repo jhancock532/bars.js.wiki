@@ -1,4 +1,4 @@
-**0. Access the `bars` array.
+**0. Access the `bars` array.**
 ```js
   for (let i = 0; i < mV.bars.length; i++){  //For each bar in the music visualisation,
     drawBar(i, mV.bars[i], mV.bars.length);  //Draw that bar to the screen by some function.
