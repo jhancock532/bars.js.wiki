@@ -1,1 +1,1 @@
-See an editable example on [CodePen](https://codepen.io/jhancock532/pen/PVZoWO)
+See an editable example of the library in action on [CodePen](https://codepen.io/jhancock532/pen/PVZoWO).
